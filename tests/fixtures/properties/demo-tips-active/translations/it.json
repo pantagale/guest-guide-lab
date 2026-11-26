@@ -1,0 +1,353 @@
+{
+  "meta": {
+    "siteDescription": "Guida digitale dimostrativa per ospiti con dati di esempio."
+  },
+  "common": {
+    "demoBadge": "Ambiente dimostrativo — dati di esempio",
+    "backToHome": "Torna alla Home",
+    "openInMaps": "Apri su Maps",
+    "openInNewTabSuffix": "si apre in una nuova scheda",
+    "watchVideo": "Guarda il video",
+    "close": "Chiudi",
+    "cancel": "Annulla",
+    "recommendedBadge": "Consigliato da noi",
+    "languageSwitcherLabel": "Selezione della lingua",
+    "languages": {
+      "it": {
+        "short": "IT",
+        "name": "Italiano"
+      },
+      "en": {
+        "short": "EN",
+        "name": "Inglese"
+      },
+      "es": {
+        "short": "ES",
+        "name": "Spagnolo"
+      },
+      "fr": {
+        "short": "FR",
+        "name": "Francese"
+      }
+    },
+    "addressDemoSuffix": "indirizzo dimostrativo",
+    "floorLabel": "Piano",
+    "floorExampleValue": "2° piano (esempio)",
+    "cityLabel": "Città",
+    "addressLabel": "Indirizzo",
+    "notFoundTitle": "Pagina non trovata",
+    "notFoundBody": "La guida o la sezione richiesta non esiste in questo ambiente dimostrativo.",
+    "notFoundAction": "Vai alla guida dimostrativa"
+  },
+  "video": {
+    "demoDisclaimer": "Video sintetico di prova: non mostra istruzioni o ambienti reali.",
+    "closeLabel": "Chiudi il video",
+    "errorMessage": "Impossibile riprodurre il video nel browser. Puoi provare ad aprire il file direttamente.",
+    "openFileFallback": "Apri il file video direttamente",
+    "titles": {
+      "portone": "Video di esempio — Portone d'ingresso",
+      "scale-ascensore": "Video di esempio — Rampa e ascensore",
+      "porta-esterno": "Video di esempio — Porta dall'esterno",
+      "porta-interno": "Video di esempio — Porta dall'interno",
+      "modem-gateway": "Video di esempio — Modem e gateway Wi-Fi",
+      "climatizzatore": "Video di esempio — Climatizzatore",
+      "riscaldamento": "Video di esempio — Riscaldamento",
+      "lavatrice": "Video di esempio — Lavatrice",
+      "tv-netflix": "Video di esempio — TV e Netflix",
+      "finestre-persiane": "Video di esempio — Finestre e persiane"
+    }
+  },
+  "home": {
+    "subtitle": "Scegli una sezione per esplorare le funzioni della guida dimostrativa.",
+    "gridLabel": "Sezioni della guida"
+  },
+  "modules": {
+    "come-arrivare": {
+      "title": "Come arrivare",
+      "intro": "Indicazioni dimostrative dai principali snodi di arrivo a Roma, senza orari o tariffe non verificati."
+    },
+    "accesso": {
+      "title": "Accesso",
+      "intro": "Sequenza di esempio per orientarsi dall'ingresso su strada fino alla porta dell'appartamento."
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "intro": "Credenziali fittizie per testare la visualizzazione e la copia della password negli appunti."
+    },
+    "la-casa": {
+      "title": "La casa",
+      "intro": "Schede sintetiche di esempio dedicate agli impianti e alle dotazioni principali."
+    },
+    "dintorni": {
+      "title": "Dintorni",
+      "intro": "Elenco di esercizi fittizi organizzati per categoria. I link Maps aprono una ricerca generica della categoria a Roma, non la sede di un locale reale."
+    },
+    "consigli": {
+      "title": "Consigli",
+      "intro": "Suggerimenti particolari di esempio da vedere o fare nei dintorni."
+    },
+    "emergenze": {
+      "title": "Emergenze",
+      "intro": "Pagina dedicata esclusivamente alle vere emergenze. Per problemi dell'appartamento consulta la sezione Contatti."
+    },
+    "contatti": {
+      "title": "Contatti",
+      "intro": "Informazioni dimostrative su come gli ospiti comunicano con gli host durante il soggiorno."
+    },
+    "recensione": {
+      "title": "Recensione",
+      "intro": "Esempio di invito cordiale a condividere l'esperienza del soggiorno."
+    }
+  },
+  "gettingHere": {
+    "mapsDemoNote": "I collegamenti Maps di questa pagina aprono luoghi generici reali (aeroporti o stazione) per provare la navigazione e non puntano all'indirizzo dimostrativo.",
+    "jumpToTermini": "Vai alle indicazioni da Termini",
+    "blocks": {
+      "fiumicino": {
+        "title": "Aeroporto di Fiumicino (FCO)",
+        "description": "In questo scenario dimostrativo il collegamento verso il centro avviene tramite treno o autobus fino alla stazione Roma Termini, da cui proseguire con i mezzi urbani.",
+        "mapLabel": "Apri Aeroporto di Fiumicino su Maps",
+        "mapAria": "Apri Aeroporto di Fiumicino su Google Maps"
+      },
+      "ciampino": {
+        "title": "Aeroporto di Ciampino (CIA)",
+        "description": "Nello scenario di esempio si può raggiungere Roma Termini con i servizi bus aeroportuali oppure con il collegamento combinato verso la rete ferroviaria.",
+        "mapLabel": "Apri Aeroporto di Ciampino su Maps",
+        "mapAria": "Apri Aeroporto di Ciampino su Google Maps"
+      },
+      "termini": {
+        "title": "Stazione Roma Termini",
+        "description": "Da Termini, in una guida reale, verrebbero indicate la linea metro o autobus di riferimento e il breve tratto a piedi fino all'ingresso.",
+        "mapLabel": "Apri Roma Termini su Maps",
+        "mapAria": "Apri Stazione Roma Termini su Google Maps",
+        "transitLabel": "Consulta i trasporti da Termini",
+        "transitAria": "Apri ricerca trasporti pubblici a Roma Termini su Google Maps"
+      }
+    }
+  },
+  "access": {
+    "codesNotice": "Nota dimostrativa: nessun codice reale è presente in questa guida. In un soggiorno effettivo, i codici di accesso vengono comunicati separatamente dagli host prima dell'arrivo.",
+    "steps": {
+      "ingresso": {
+        "title": "1. Riconoscere l'ingresso",
+        "body": "Raggiungi il civico dimostrativo indicato sopra. L'ingresso di esempio è riconoscibile dal portone principale sul lato destro della facciata."
+      },
+      "portone": {
+        "title": "2. Aprire il portone su strada",
+        "body": "In questo scenario dimostrativo il portone si apre digitando il codice temporaneo sul tastierino esterno oppure utilizzando il citofono indicato dagli host."
+      },
+      "scale-ascensore": {
+        "title": "3. Salire la rampa e usare l'ascensore",
+        "body": "Oltrepassato il portone, percorri la breve rampa d'esempio fino al pianerottolo dove si trovano le scale e l'ascensore condominiale."
+      },
+      "piano": {
+        "title": "4. Raggiungere il piano",
+        "body": "Sali fino al 2° piano di esempio. All'uscita dall'ascensore prosegui lungo il corridoio fino alla porta contrassegnata dal numero interno dimostrativo."
+      },
+      "porta-esterno": {
+        "title": "5. Aprire la porta dall'esterno",
+        "body": "Inserisci sulla tastiera della serratura di esempio il codice fornito separatamente, attendi il segnale acustico e abbassa la maniglia con calma."
+      },
+      "porta-interno": {
+        "title": "6. Uscire e richiudere dall'interno",
+        "body": "Per uscire dall'appartamento di esempio usa la maniglia interna. Verifica sempre che la porta sia ben accostata quando rientri o esci."
+      }
+    }
+  },
+  "wifi": {
+    "networkLabel": "Nome rete (SSID)",
+    "passwordLabel": "Password di esempio",
+    "copyButton": "Copia password",
+    "copiedButton": "Copiato",
+    "copiedAnnouncement": "Password copiata negli appunti.",
+    "copyError": "Impossibile copiare automaticamente. Seleziona e copia la password manualmente.",
+    "modemWarningTitle": "Non scollegare modem e gateway",
+    "modemWarningBody": "In questo scenario dimostrativo modem e gateway restano sempre alimentati perché mantengono attiva la connessione della serratura elettronica. Evita di spegnere la presa dedicata."
+  },
+  "house": {
+    "sections": {
+      "climatizzatore": {
+        "title": "Climatizzatore",
+        "body": "Testo dimostrativo: utilizza il telecomando dedicato per accendere, regolare la temperatura e spegnere l'unità quando esci dalla stanza.",
+        "note": "Esempio di nota breve: tieni le finestre chiuse durante l'uso per un comfort migliore."
+      },
+      "riscaldamento": {
+        "title": "Riscaldamento",
+        "body": "Testo dimostrativo: la regolazione avviene tramite il termostato a parete di esempio. Evita di coprire i radiatori con tessuti o bagagli."
+      },
+      "lavatrice": {
+        "title": "Lavatrice",
+        "body": "Testo dimostrativo: scegli un programma breve o standard dal selettore frontale, aggiungi una dose moderata di detersivo e avvia il ciclo. A fine lavaggio lascia lo sportello leggermente socchiuso."
+      },
+      "forno": {
+        "title": "Forno",
+        "body": "Testo dimostrativo: seleziona la modalità di cottura e la temperatura desiderata con le manopole frontali. Al termine riporta sempre i selettori sullo zero."
+      },
+      "lavastoviglie": {
+        "title": "Lavastoviglie",
+        "body": "Testo dimostrativo per la fixture: carica i piatti rimuovendo i residui principali e avvia il programma eco."
+      },
+      "macchina-caffe": {
+        "title": "Macchina del caffè",
+        "body": "Testo dimostrativo: controlla che il serbatoio contenga acqua pulita, accendi la macchina e attendi che la spia smetta di lampeggiare prima di erogare."
+      },
+      "tv-netflix": {
+        "title": "TV e Netflix",
+        "body": "Testo dimostrativo: accendi il televisore dal telecomando principale e seleziona l'app desiderata dal menu iniziale. Se accedi con un account personale, ricorda di disconnetterti prima del check-out."
+      },
+      "finestre-persiane": {
+        "title": "Finestre e persiane",
+        "body": "Testo dimostrativo: accompagna sempre le ante durante l'apertura e verifica che i fermi delle persiane siano agganciati in caso di vento."
+      },
+      "rifiuti": {
+        "title": "Rifiuti",
+        "body": "Testo dimostrativo: in cucina sono presenti contenitori di esempio per separare organico, carta, plastica/metalli e indifferenziato. Non lasciare sacchetti sul pianerottolo."
+      },
+      "regole-casa": {
+        "title": "Regole della casa",
+        "body": "Testo dimostrativo: rispetta la quiete dell'edificio, non fumare negli ambienti interni e segnala agli host eventuali inconvenienti di esempio durante il soggiorno."
+      }
+    }
+  },
+  "nearby": {
+    "mapsAriaTemplate": "Apri ricerca generica su Maps per {name}",
+    "categories": {
+      "dining": {
+        "title": "Dove mangiare",
+        "places": {
+          "trattoria-demo-01": {
+            "name": "Trattoria Demo 01",
+            "description": "Locale fittizio di esempio con cucina tradizionale in stile familiare."
+          },
+          "osteria-demo-02": {
+            "name": "Osteria Demo 02",
+            "description": "Esercizio dimostrativo pensato per cene tranquille con piatti stagionali."
+          },
+          "pizzeria-demo-03": {
+            "name": "Pizzeria Demo 03",
+            "description": "Pizzeria di esempio con impasti leggeri e proposte classiche."
+          },
+          "bistrot-demo-04": {
+            "name": "Bistrot Demo 04",
+            "description": "Indirizzo fittizio per un pranzo veloce o un piatto unico."
+          },
+          "taverna-demo-05": {
+            "name": "Taverna Demo 05",
+            "description": "Locale dimostrativo con atmosfera informale e primi piatti."
+          },
+          "cucina-demo-06": {
+            "name": "Cucina Demo 06",
+            "description": "Ristorante di prova con menu essenziale e opzioni vegetariane."
+          },
+          "forno-demo-07": {
+            "name": "Forno Demo 07",
+            "description": "Pizza al taglio e focacce fittizie ideali per una pausa rapida."
+          }
+        }
+      },
+      "sweetBreaks": {
+        "title": "Colazione e pause golose",
+        "places": {
+          "pasticceria-demo-01": {
+            "name": "Pasticceria Demo 01",
+            "description": "Pasticceria di esempio per colazioni con lievitati e caffè."
+          },
+          "gelateria-demo-02": {
+            "name": "Gelateria Demo 02",
+            "description": "Gelateria fittizia con gusti classici e sorbetti di frutta."
+          },
+          "caffetteria-demo-03": {
+            "name": "Caffetteria Demo 03",
+            "description": "Bar dimostrativo con posti a sedere per una pausa rilassata."
+          },
+          "cornetteria-demo-04": {
+            "name": "Cornetteria Demo 04",
+            "description": "Locale di esempio dedicato a cornetti e dolci da forno."
+          }
+        }
+      },
+      "drinks": {
+        "title": "Aperitivo e drink",
+        "places": {}
+      },
+      "groceries": {
+        "title": "Spesa e alimentari",
+        "places": {
+          "bottega-demo-01": {
+            "name": "Bottega Demo 01",
+            "description": "Alimentari di esempio per pane, frutta e prodotti essenziali."
+          },
+          "mercato-demo-02": {
+            "name": "Supermercato Demo 02",
+            "description": "Punto vendita dimostrativo per la spesa quotidiana."
+          }
+        }
+      },
+      "usefulServices": {
+        "title": "Servizi utili",
+        "places": {
+          "farmacia-demo": {
+            "name": "Farmacia Demo",
+            "description": "Farmacia di esempio per necessità sanitarie di base."
+          },
+          "lavanderia-demo": {
+            "name": "Lavanderia Demo",
+            "description": "Lavanderia fittizia utile per lavaggi e asciugature rapide."
+          }
+        }
+      }
+    }
+  },
+  "tips": {
+    "mapsAriaTemplate": "Apri ricerca Maps per {name}",
+    "items": {
+      "belvedere-demo-01": {
+        "name": "Belvedere Demo 01",
+        "description": "Punto panoramico di esempio ideale per una breve sosta al tramonto."
+      },
+      "passeggiata-demo-02": {
+        "name": "Passeggiata Demo 02",
+        "description": "Percorso pedonale fittizio tra vie tranquille e piccoli scorci."
+      },
+      "libreria-demo-03": {
+        "name": "Libreria Demo 03",
+        "description": "Spazio culturale dimostrativo con volumi illustrati e cartine."
+      }
+    }
+  },
+  "emergency": {
+    "scopeWarning": "Usa questa pagina solo in caso di vera emergenza medica, incendio o pericolo immediato.",
+    "numberLabel": "Numero unico di emergenza europeo",
+    "addressCardTitle": "Dati dimostrativi da comunicare",
+    "callButton": "Chiama il 112",
+    "noJsNotice": "Senza JavaScript il numero 112 rimane leggibile qui sopra e può essere composto manualmente dal telefono.",
+    "dialog": {
+      "title": "Conferma la chiamata al 112",
+      "description": "Stai per simulare una chiamata al numero di emergenza 112. In questo ambiente dimostrativo non verrà avviata alcuna telefonata reale.",
+      "realDescription": "Conferma solo se si tratta di una vera emergenza. Continuando si aprirà il dialer del telefono verso il 112.",
+      "confirmButton": "Continua alla chiamata",
+      "demoConfirmedTitle": "Simulazione completata",
+      "demoConfirmedBody": "Modalità dimostrativa attiva: nessuna chiamata reale al 112 è stata avviata.",
+      "closeAfterDemo": "Chiudi avviso"
+    }
+  },
+  "contacts": {
+    "groupTitle": "Gruppo WhatsApp del soggiorno (scenario dimostrativo)",
+    "groupBody": "In questo scenario dimostrativo gli ospiti comunicano tramite il gruppo WhatsApp dedicato alla propria prenotazione, gestito dai due host.",
+    "responseNote": "Gli host rispondono appena possibile durante la giornata; questo canale di esempio non offre un presidio istantaneo né attivo 24 ore su 24.",
+    "emergencyTitle": "Hai una vera emergenza?",
+    "emergencyBody": "Per emergenze mediche, sicurezza o incendi usa la pagina Emergenze.",
+    "emergencyAction": "Vai a Emergenze"
+  },
+  "review": {
+    "heading": "Racconta la tua esperienza",
+    "paragraph1": "Se il soggiorno di esempio ti è stato utile, una breve recensione su Google aiuta altri viaggiatori a capire cosa aspettarsi con chiarezza.",
+    "paragraph2": "Se hai prenotato tramite una piattaforma dedicata, puoi condividere un riscontro anche lì, raccontando liberamente ciò che hai apprezzato o trovato migliorabile.",
+    "demoButton": "Prova il pulsante recensione",
+    "realButton": "Lascia una recensione",
+    "demoConfirmedTitle": "Simulazione pulsante recensione",
+    "demoConfirmedBody": "Modalità dimostrativa attiva: nessun link esterno è stato aperto e nessuna recensione è stata inviata.",
+    "feedbackTitle": "Hai un suggerimento per gli host?",
+    "feedbackBody": "Per consigli pratici o segnalazioni puoi scriverci direttamente nel gruppo WhatsApp del soggiorno."
+  }
+}

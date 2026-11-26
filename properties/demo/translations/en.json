@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "siteDescription": "Demo digital guest guide with sample apartment data."
+  },
+  "common": {
+    "demoBadge": "Demo environment — sample data",
+    "backToHome": "Back to Home",
+    "openInMaps": "Open in Maps",
+    "openInNewTabSuffix": "opens in a new tab",
+    "watchVideo": "Watch video",
+    "close": "Close",
+    "cancel": "Cancel",
+    "recommendedBadge": "Recommended by us",
+    "languageSwitcherLabel": "Language selection",
+    "languages": {
+      "it": { "short": "IT", "name": "Italian" },
+      "en": { "short": "EN", "name": "English" },
+      "es": { "short": "ES", "name": "Spanish" },
+      "fr": { "short": "FR", "name": "French" }
+    },
+    "addressDemoSuffix": "demo address",
+    "floorLabel": "Floor",
+    "floorExampleValue": "2nd floor (sample)",
+    "cityLabel": "City",
+    "addressLabel": "Address",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The requested guide or section does not exist in this demo environment.",
+    "notFoundAction": "Go to the demo guide"
+  },
+  "video": {
+    "demoDisclaimer": "Synthetic demo video: does not show real instructions or rooms.",
+    "closeLabel": "Close video",
+    "errorMessage": "Unable to play the video in this browser. You can try opening the video file directly.",
+    "openFileFallback": "Open video file directly",
+    "titles": {
+      "portone": "Sample video — Street entrance gate",
+      "scale-ascensore": "Sample video — Ramp and elevator",
+      "porta-esterno": "Sample video — Door from outside",
+      "porta-interno": "Sample video — Door from inside",
+      "modem-gateway": "Sample video — Wi-Fi modem and gateway",
+      "climatizzatore": "Sample video — Air conditioning",
+      "riscaldamento": "Sample video — Heating",
+      "lavatrice": "Sample video — Washing machine",
+      "tv-netflix": "Sample video — TV and Netflix",
+      "finestre-persiane": "Sample video — Windows and shutters"
+    }
+  },
+  "home": {
+    "subtitle": "Choose a section to explore the features of this demo guest guide.",
+    "gridLabel": "Guide sections"
+  },
+  "modules": {
+    "come-arrivare": {
+      "title": "Getting here",
+      "intro": "Sample arrival directions from Rome's main transit hubs, without unverified schedules or fares."
+    },
+    "accesso": {
+      "title": "Access",
+      "intro": "Sample step-by-step sequence from the street entrance to the apartment door."
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "intro": "Sample network credentials to test password display and clipboard copy."
+    },
+    "la-casa": {
+      "title": "The home",
+      "intro": "Brief sample guides for main appliances and household features."
+    },
+    "dintorni": {
+      "title": "Nearby",
+      "intro": "List of fictional places grouped by category. Maps links open a generic category search in Rome, not a real venue address."
+    },
+    "consigli": {
+      "title": "Tips",
+      "intro": "Sample curated ideas of things to see or do nearby."
+    },
+    "emergenze": {
+      "title": "Emergencies",
+      "intro": "Dedicated exclusively to real emergencies. For apartment issues, check the Contacts section."
+    },
+    "contatti": {
+      "title": "Contacts",
+      "intro": "Sample details on how guests reach the hosts during their stay."
+    },
+    "recensione": {
+      "title": "Review",
+      "intro": "Sample warm invitation to share feedback about a stay."
+    }
+  },
+  "gettingHere": {
+    "mapsDemoNote": "Maps links on this page open generic real transit hubs (airports or station) for testing and do not point to the demo address.",
+    "jumpToTermini": "Jump to directions from Termini",
+    "blocks": {
+      "fiumicino": {
+        "title": "Fiumicino Airport (FCO)",
+        "description": "In this demo scenario, travelers typically reach central Rome by train or bus to Roma Termini station, then continue using city transit.",
+        "mapLabel": "Open Fiumicino Airport in Maps",
+        "mapAria": "Open Rome Fiumicino Airport in Google Maps"
+      },
+      "ciampino": {
+        "title": "Ciampino Airport (CIA)",
+        "description": "In this sample scenario, airport buses or combined transit options connect to Roma Termini station.",
+        "mapLabel": "Open Ciampino Airport in Maps",
+        "mapAria": "Open Rome Ciampino Airport in Google Maps"
+      },
+      "termini": {
+        "title": "Roma Termini Station",
+        "description": "In a live guide, this block would describe the recommended metro or bus line from Termini and the short walk to the building entrance.",
+        "mapLabel": "Open Roma Termini in Maps",
+        "mapAria": "Open Roma Termini Station in Google Maps",
+        "transitLabel": "Explore transit from Termini",
+        "transitAria": "Open public transit search around Roma Termini in Google Maps"
+      }
+    }
+  },
+  "access": {
+    "codesNotice": "Demo notice: no real access codes are included here. For an actual stay, entry codes would be shared separately by the hosts before arrival.",
+    "steps": {
+      "ingresso": {
+        "title": "1. Find the entrance",
+        "body": "Head to the demo street address shown above. The sample building entrance is marked by the main door on the right side of the facade."
+      },
+      "portone": {
+        "title": "2. Open the street gate",
+        "body": "In this sample setup, the street door opens either by entering a temporary code on the keypad or by using the intercom indicated by the hosts."
+      },
+      "scale-ascensore": {
+        "title": "3. Follow the ramp to the elevator",
+        "body": "Once inside the building, walk up the short sample ramp to the landing where both the stairs and the elevator are located."
+      },
+      "piano": {
+        "title": "4. Reach the floor",
+        "body": "Go up to the sample 2nd floor. Exiting the elevator, continue along the hallway to the door marked with the demo unit number."
+      },
+      "porta-esterno": {
+        "title": "5. Open the door from outside",
+        "body": "Enter the separately provided sample code on the smart lock keypad, wait for the confirmation beep, and press the handle gently."
+      },
+      "porta-interno": {
+        "title": "6. Exit and close from inside",
+        "body": "To leave the sample apartment, use the inside handle as usual. Make sure the door closes firmly whenever you enter or leave."
+      }
+    }
+  },
+  "wifi": {
+    "networkLabel": "Network name (SSID)",
+    "passwordLabel": "Sample password",
+    "copyButton": "Copy password",
+    "copiedButton": "Copied",
+    "copiedAnnouncement": "Password copied to clipboard.",
+    "copyError": "Could not copy automatically. Please select and copy the password manually.",
+    "modemWarningTitle": "Do not unplug modem or gateway",
+    "modemWarningBody": "In this demo scenario, the modem and gateway must stay powered on because they keep the connected door lock online. Please avoid unplugging their dedicated outlet."
+  },
+  "house": {
+    "sections": {
+      "climatizzatore": {
+        "title": "Air conditioning",
+        "body": "Sample text: use the dedicated remote to turn the unit on, adjust the temperature, and switch it off when leaving the room.",
+        "note": "Sample tip: keep windows closed while running for better comfort."
+      },
+      "riscaldamento": {
+        "title": "Heating",
+        "body": "Sample text: temperature is adjusted using the sample wall thermostat. Avoid covering radiators with fabrics or luggage."
+      },
+      "lavatrice": {
+        "title": "Washing machine",
+        "body": "Sample text: pick a short or standard cycle on the front dial, add a moderate amount of detergent, and start the wash. Leave the door slightly ajar afterward."
+      },
+      "forno": {
+        "title": "Oven",
+        "body": "Sample text: choose the cooking mode and temperature using the front knobs. Always return the controls to zero when finished."
+      },
+      "lavastoviglie": {
+        "title": "Dishwasher",
+        "body": ""
+      },
+      "macchina-caffe": {
+        "title": "Coffee maker",
+        "body": "Sample text: check that the tank has fresh water, turn on the machine, and wait until the indicator light becomes steady before brewing."
+      },
+      "tv-netflix": {
+        "title": "TV and Netflix",
+        "body": "Sample text: turn on the TV with the main remote and pick your app from the home menu. If you sign in to a personal account, remember to sign out before check-out."
+      },
+      "finestre-persiane": {
+        "title": "Windows and shutters",
+        "body": "Sample text: guide window sashes gently when opening and secure the shutter catches whenever it is windy."
+      },
+      "rifiuti": {
+        "title": "Waste and recycling",
+        "body": "Sample text: the sample kitchen includes bins to separate organic waste, paper, plastic/metal, and general waste. Please do not leave bags on the hallway landing."
+      },
+      "regole-casa": {
+        "title": "House rules",
+        "body": "Sample text: please respect building quietness, do not smoke indoors, and let the hosts know if any sample issue arises during the stay."
+      }
+    }
+  },
+  "nearby": {
+    "mapsAriaTemplate": "Open generic Maps search for {name}",
+    "categories": {
+      "dining": {
+        "title": "Where to eat",
+        "places": {
+          "trattoria-demo-01": {
+            "name": "Trattoria Demo 01",
+            "description": "Fictional sample spot serving traditional home-style dishes."
+          },
+          "osteria-demo-02": {
+            "name": "Osteria Demo 02",
+            "description": "Demo restaurant suited for relaxed dinners with seasonal plates."
+          },
+          "pizzeria-demo-03": {
+            "name": "Pizzeria Demo 03",
+            "description": "Sample pizzeria featuring light dough and classic toppings."
+          },
+          "bistrot-demo-04": {
+            "name": "Bistrot Demo 04",
+            "description": "Fictional venue ideal for a quick lunch or single-course meal."
+          },
+          "taverna-demo-05": {
+            "name": "Taverna Demo 05",
+            "description": "Demo tavern with a casual atmosphere and pasta dishes."
+          },
+          "cucina-demo-06": {
+            "name": "Cucina Demo 06",
+            "description": "Sample eatery with a concise menu and vegetarian options."
+          },
+          "forno-demo-07": {
+            "name": "Forno Demo 07",
+            "description": "Fictional bakery offering pizza by the slice and focaccia."
+          }
+        }
+      },
+      "sweetBreaks": {
+        "title": "Breakfast and sweet breaks",
+        "places": {
+          "pasticceria-demo-01": {
+            "name": "Pasticceria Demo 01",
+            "description": "Sample pastry shop for morning pastries and espresso."
+          },
+          "gelateria-demo-02": {
+            "name": "Gelateria Demo 02",
+            "description": "Fictional gelato shop with classic flavors and fruit sorbets."
+          },
+          "caffetteria-demo-03": {
+            "name": "Caffetteria Demo 03",
+            "description": "Demo coffee bar with seating for an unhurried break."
+          },
+          "cornetteria-demo-04": {
+            "name": "Cornetteria Demo 04",
+            "description": "Sample bakery specializing in fresh croissants and pastries."
+          }
+        }
+      },
+      "drinks": {
+        "title": "Aperitivo and drinks",
+        "places": {}
+      },
+      "groceries": {
+        "title": "Groceries and food",
+        "places": {
+          "bottega-demo-01": {
+            "name": "Bottega Demo 01",
+            "description": "Sample corner shop for bread, fruit, and daily essentials."
+          },
+          "mercato-demo-02": {
+            "name": "Supermercato Demo 02",
+            "description": "Demo supermarket suitable for everyday grocery shopping."
+          }
+        }
+      },
+      "usefulServices": {
+        "title": "Useful services",
+        "places": {
+          "farmacia-demo": {
+            "name": "Farmacia Demo",
+            "description": "Sample pharmacy for basic health needs."
+          },
+          "lavanderia-demo": {
+            "name": "Lavanderia Demo",
+            "description": "Fictional laundry service for quick wash and dry cycles."
+          }
+        }
+      }
+    }
+  },
+  "tips": {
+    "mapsAriaTemplate": "Open Maps search for {name}",
+    "items": {}
+  },
+  "emergency": {
+    "scopeWarning": "Use this page only for genuine medical emergencies, fires, or immediate danger.",
+    "numberLabel": "European emergency number",
+    "addressCardTitle": "Sample details to share",
+    "callButton": "Call 112",
+    "noJsNotice": "Without JavaScript, 112 remains readable above and can be dialed manually from your phone.",
+    "dialog": {
+      "title": "Confirm calling 112",
+      "description": "You are about to simulate a call to emergency number 112. In this demo environment, no real phone call will be placed.",
+      "realDescription": "Confirm only if this is a genuine emergency. Continuing will open your phone dialer to call 112.",
+      "confirmButton": "Continue to call",
+      "demoConfirmedTitle": "Simulation complete",
+      "demoConfirmedBody": "Demo mode is active: no real call to 112 was started.",
+      "closeAfterDemo": "Close notice"
+    }
+  },
+  "contacts": {
+    "groupTitle": "Stay WhatsApp group (demo scenario)",
+    "groupBody": "In this demo scenario, guests stay in touch using the WhatsApp group created for their booking and managed by the two hosts.",
+    "responseNote": "The hosts reply as soon as possible during the day; this sample channel does not promise instant or 24/7 support.",
+    "emergencyTitle": "Is this a real emergency?",
+    "emergencyBody": "For medical, safety, or fire emergencies, use the Emergencies page.",
+    "emergencyAction": "Go to Emergencies"
+  },
+  "review": {
+    "heading": "Share your experience",
+    "paragraph1": "If this sample stay was helpful, leaving a short review on Google helps future travelers know what to expect.",
+    "paragraph2": "If you booked through a travel platform, you are welcome to share honest feedback there as well about what worked well or could be improved.",
+    "demoButton": "Try the review button",
+    "realButton": "Leave a review",
+    "demoConfirmedTitle": "Review button simulation",
+    "demoConfirmedBody": "Demo mode is active: no external link was opened and no review was submitted.",
+    "feedbackTitle": "Have a suggestion for the hosts?",
+    "feedbackBody": "For practical tips or feedback, feel free to write directly in your stay WhatsApp group."
+  }
+}

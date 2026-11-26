@@ -1,0 +1,276 @@
+{
+  "property": {
+    "slug": "demo-tips-empty-enabled",
+    "brandName": "Guest Guide Lab",
+    "logoPath": "/properties/demo/images/logo.svg",
+    "address": {
+      "street": "Via Esempio 7",
+      "city": "Roma",
+      "floor": "2"
+    }
+  },
+  "modules": [
+    {
+      "id": "come-arrivare",
+      "enabled": true
+    },
+    {
+      "id": "accesso",
+      "enabled": true
+    },
+    {
+      "id": "wifi",
+      "enabled": true
+    },
+    {
+      "id": "la-casa",
+      "enabled": true
+    },
+    {
+      "id": "dintorni",
+      "enabled": true
+    },
+    {
+      "id": "consigli",
+      "enabled": true
+    },
+    {
+      "id": "emergenze",
+      "enabled": true
+    },
+    {
+      "id": "contatti",
+      "enabled": true
+    },
+    {
+      "id": "recensione",
+      "enabled": true
+    }
+  ],
+  "media": {
+    "videos": {
+      "verticalDemo": {
+        "src": "/properties/demo/videos/demo-vertical.mp4",
+        "orientation": "vertical"
+      },
+      "horizontalDemo": {
+        "src": "/properties/demo/videos/demo-horizontal.mp4",
+        "orientation": "horizontal"
+      }
+    }
+  },
+  "mapsCatalog": {
+    "fiumicino": "https://www.google.com/maps/search/?api=1&query=Aeroporto+di+Roma+Fiumicino",
+    "ciampino": "https://www.google.com/maps/search/?api=1&query=Aeroporto+di+Roma+Ciampino",
+    "termini": "https://www.google.com/maps/search/?api=1&query=Stazione+Roma+Termini",
+    "transitRoma": "https://www.google.com/maps/search/?api=1&query=Trasporti+pubblici+Roma+Termini",
+    "diningSearch": "https://www.google.com/maps/search/?api=1&query=Ristoranti+Roma",
+    "sweetBreaksSearch": "https://www.google.com/maps/search/?api=1&query=Pasticcerie+e+bar+Roma",
+    "groceriesSearch": "https://www.google.com/maps/search/?api=1&query=Supermercati+Roma",
+    "pharmacySearch": "https://www.google.com/maps/search/?api=1&query=Farmacia+Roma",
+    "laundrySearch": "https://www.google.com/maps/search/?api=1&query=Lavanderia+Roma"
+  },
+  "gettingHere": {
+    "blocks": [
+      {
+        "id": "fiumicino",
+        "mapId": "fiumicino",
+        "showTerminiJump": true
+      },
+      {
+        "id": "ciampino",
+        "mapId": "ciampino",
+        "showTerminiJump": true
+      },
+      {
+        "id": "termini",
+        "mapId": "termini",
+        "transitMapId": "transitRoma"
+      }
+    ]
+  },
+  "access": {
+    "steps": [
+      {
+        "id": "ingresso"
+      },
+      {
+        "id": "portone",
+        "videoId": "verticalDemo"
+      },
+      {
+        "id": "scale-ascensore",
+        "videoId": "verticalDemo"
+      },
+      {
+        "id": "piano"
+      },
+      {
+        "id": "porta-esterno",
+        "videoId": "verticalDemo"
+      },
+      {
+        "id": "porta-interno",
+        "videoId": "verticalDemo"
+      }
+    ]
+  },
+  "wifi": {
+    "ssid": "GuestGuide-DEMO",
+    "password": "SoloEsempio-1234",
+    "modemVideoId": "verticalDemo"
+  },
+  "house": {
+    "sections": [
+      {
+        "id": "climatizzatore",
+        "videoId": "horizontalDemo"
+      },
+      {
+        "id": "riscaldamento",
+        "videoId": "horizontalDemo"
+      },
+      {
+        "id": "lavatrice",
+        "videoId": "verticalDemo"
+      },
+      {
+        "id": "forno"
+      },
+      {
+        "id": "lavastoviglie"
+      },
+      {
+        "id": "macchina-caffe"
+      },
+      {
+        "id": "tv-netflix",
+        "videoId": "horizontalDemo"
+      },
+      {
+        "id": "finestre-persiane",
+        "videoId": "verticalDemo"
+      },
+      {
+        "id": "rifiuti"
+      },
+      {
+        "id": "regole-casa"
+      }
+    ]
+  },
+  "nearby": {
+    "categories": [
+      {
+        "id": "dining",
+        "places": [
+          {
+            "id": "trattoria-demo-01",
+            "recommended": true,
+            "mapId": "diningSearch"
+          },
+          {
+            "id": "osteria-demo-02",
+            "recommended": false,
+            "mapId": "diningSearch"
+          },
+          {
+            "id": "pizzeria-demo-03",
+            "recommended": true,
+            "mapId": "diningSearch"
+          },
+          {
+            "id": "bistrot-demo-04",
+            "recommended": false,
+            "mapId": "diningSearch"
+          },
+          {
+            "id": "taverna-demo-05",
+            "recommended": true,
+            "mapId": "diningSearch"
+          },
+          {
+            "id": "cucina-demo-06",
+            "recommended": false,
+            "mapId": "diningSearch"
+          },
+          {
+            "id": "forno-demo-07",
+            "recommended": true,
+            "mapId": "diningSearch"
+          }
+        ]
+      },
+      {
+        "id": "sweetBreaks",
+        "places": [
+          {
+            "id": "pasticceria-demo-01",
+            "recommended": false,
+            "mapId": "sweetBreaksSearch"
+          },
+          {
+            "id": "gelateria-demo-02",
+            "recommended": false,
+            "mapId": "sweetBreaksSearch"
+          },
+          {
+            "id": "caffetteria-demo-03",
+            "recommended": false,
+            "mapId": "sweetBreaksSearch"
+          },
+          {
+            "id": "cornetteria-demo-04",
+            "recommended": false,
+            "mapId": "sweetBreaksSearch"
+          }
+        ]
+      },
+      {
+        "id": "drinks",
+        "places": []
+      },
+      {
+        "id": "groceries",
+        "places": [
+          {
+            "id": "bottega-demo-01",
+            "recommended": false,
+            "mapId": "groceriesSearch"
+          },
+          {
+            "id": "mercato-demo-02",
+            "recommended": false,
+            "mapId": "groceriesSearch"
+          }
+        ]
+      },
+      {
+        "id": "usefulServices",
+        "places": [
+          {
+            "id": "farmacia-demo",
+            "recommended": true,
+            "mapId": "pharmacySearch"
+          },
+          {
+            "id": "lavanderia-demo",
+            "recommended": false,
+            "mapId": "laundrySearch"
+          }
+        ]
+      }
+    ]
+  },
+  "tips": {
+    "items": []
+  },
+  "emergency": {
+    "number": "112",
+    "demoMode": true
+  },
+  "review": {
+    "demoMode": true,
+    "reviewUrl": null
+  }
+}

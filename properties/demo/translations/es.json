@@ -1,0 +1,328 @@
+{
+  "meta": {
+    "siteDescription": "Guía digital demostrativa para huéspedes con datos de ejemplo."
+  },
+  "common": {
+    "demoBadge": "Entorno de demostración — datos de ejemplo",
+    "backToHome": "Volver al inicio",
+    "openInMaps": "Abrir en Maps",
+    "openInNewTabSuffix": "se abre en una pestaña nueva",
+    "watchVideo": "Ver el vídeo",
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "recommendedBadge": "Recomendado por nosotros",
+    "languageSwitcherLabel": "Selección de idioma",
+    "languages": {
+      "it": { "short": "IT", "name": "Italiano" },
+      "en": { "short": "EN", "name": "Inglés" },
+      "es": { "short": "ES", "name": "Español" },
+      "fr": { "short": "FR", "name": "Francés" }
+    },
+    "addressDemoSuffix": "dirección de demostración",
+    "floorLabel": "Planta",
+    "floorExampleValue": "2.ª planta (ejemplo)",
+    "cityLabel": "Ciudad",
+    "addressLabel": "Dirección",
+    "notFoundTitle": "Página no encontrada",
+    "notFoundBody": "La guía o la sección solicitada no existe en este entorno de demostración.",
+    "notFoundAction": "Ir a la guía de demostración"
+  },
+  "video": {
+    "demoDisclaimer": "Vídeo sintético de prueba: no muestra instrucciones ni estancias reales.",
+    "closeLabel": "Cerrar el vídeo",
+    "errorMessage": "No se puede reproducir el vídeo en este navegador. Puedes intentar abrir el archivo directamente.",
+    "openFileFallback": "Abrir el archivo de vídeo directamente",
+    "titles": {
+      "portone": "Vídeo de ejemplo — Portal de entrada",
+      "scale-ascensore": "Vídeo de ejemplo — Rampa y ascensor",
+      "porta-esterno": "Vídeo de ejemplo — Puerta desde el exterior",
+      "porta-interno": "Vídeo de ejemplo — Puerta desde el interior",
+      "modem-gateway": "Vídeo de ejemplo — Módem y pasarela Wi-Fi",
+      "climatizzatore": "Vídeo de ejemplo — Aire acondicionado",
+      "riscaldamento": "Vídeo de ejemplo — Calefacción",
+      "lavatrice": "Vídeo de ejemplo — Lavadora",
+      "tv-netflix": "Vídeo de ejemplo — TV y Netflix",
+      "finestre-persiane": "Vídeo de ejemplo — Ventanas y persianas"
+    }
+  },
+  "home": {
+    "subtitle": "Elige una sección para explorar las funciones de esta guía de demostración.",
+    "gridLabel": "Secciones de la guía"
+  },
+  "modules": {
+    "come-arrivare": {
+      "title": "Cómo llegar",
+      "intro": "Indicaciones de ejemplo desde los principales puntos de llegada a Roma, sin horarios ni tarifas sin verificar."
+    },
+    "accesso": {
+      "title": "Acceso",
+      "intro": "Secuencia de ejemplo para orientarse desde la entrada de la calle hasta la puerta del apartamento."
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "intro": "Credenciales ficticias para probar la visualización y la copia de la contraseña al portapapeles."
+    },
+    "la-casa": {
+      "title": "La casa",
+      "intro": "Guías breves de ejemplo sobre las instalaciones y los electrodomésticos principales."
+    },
+    "dintorni": {
+      "title": "Alrededores",
+      "intro": "Lista de comercios ficticios organizados por categoría. Los enlaces de Maps abren una búsqueda genérica de la categoría en Roma, no un local real."
+    },
+    "consigli": {
+      "title": "Recomendaciones",
+      "intro": "Sugerencias especiales de ejemplo para ver o hacer en la zona."
+    },
+    "emergenze": {
+      "title": "Emergencias",
+      "intro": "Página dedicada únicamente a emergencias reales. Para incidencias del apartamento, consulta la sección Contacto."
+    },
+    "contatti": {
+      "title": "Contacto",
+      "intro": "Información de ejemplo sobre cómo los huéspedes se comunican con los anfitriones durante la estancia."
+    },
+    "recensione": {
+      "title": "Reseña",
+      "intro": "Ejemplo de invitación cordial para compartir la experiencia de la estancia."
+    }
+  },
+  "gettingHere": {
+    "mapsDemoNote": "Los enlaces de Maps de esta página abren lugares reales genéricos (aeropuertos o estación) para probar la navegación y no apuntan a la dirección de ejemplo.",
+    "jumpToTermini": "Ir a las indicaciones desde Termini",
+    "blocks": {
+      "fiumicino": {
+        "title": "Aeropuerto de Fiumicino (FCO)",
+        "description": "En este escenario de ejemplo el trayecto hacia el centro se realiza en tren o autobús hasta la estación Roma Termini, para continuar después con transporte urbano.",
+        "mapLabel": "Abrir Aeropuerto de Fiumicino en Maps",
+        "mapAria": "Abrir Aeropuerto de Roma Fiumicino en Google Maps"
+      },
+      "ciampino": {
+        "title": "Aeropuerto de Ciampino (CIA)",
+        "description": "En este escenario de ejemplo es posible llegar a Roma Termini mediante autobuses aeroportuarios o enlaces combinados con la red ferroviaria.",
+        "mapLabel": "Abrir Aeropuerto de Ciampino en Maps",
+        "mapAria": "Abrir Aeropuerto de Roma Ciampino en Google Maps"
+      },
+      "termini": {
+        "title": "Estación Roma Termini",
+        "description": "En una guía real, este bloque indicaría la línea de metro o autobús recomendada desde Termini y el breve recorrido a pie hasta el portal.",
+        "mapLabel": "Abrir Roma Termini en Maps",
+        "mapAria": "Abrir Estación Roma Termini en Google Maps",
+        "transitLabel": "Consultar transporte desde Termini",
+        "transitAria": "Abrir búsqueda de transporte público en Roma Termini en Google Maps"
+      }
+    }
+  },
+  "access": {
+    "codesNotice": "Aviso de demostración: esta guía no contiene códigos reales. En una estancia efectiva, los anfitriones comparten los códigos por separado antes de la llegada.",
+    "steps": {
+      "ingresso": {
+        "title": "1. Reconocer la entrada",
+        "body": "Dirígete al número de ejemplo indicado arriba. La entrada demostrativa se identifica por el portal principal situado a la derecha de la fachada."
+      },
+      "portone": {
+        "title": "2. Abrir el portal de la calle",
+        "body": "En este escenario de ejemplo el portal se abre introduciendo el código temporal en el teclado exterior o utilizando el interfono indicado por los anfitriones."
+      },
+      "scale-ascensore": {
+        "title": "3. Subir la rampa y usar el ascensor",
+        "body": "Tras cruzar el portal, recorre la breve rampa de ejemplo hasta el rellano donde se encuentran las escaleras y el ascensor del edificio."
+      },
+      "piano": {
+        "title": "4. Llegar a la planta",
+        "body": "Sube hasta la 2.ª planta de ejemplo. Al salir del ascensor, avanza por el pasillo hasta la puerta señalada con el número interior demostrativo."
+      },
+      "porta-esterno": {
+        "title": "5. Abrir la puerta desde el exterior",
+        "body": "Introduce en el teclado de la cerradura de ejemplo el código facilitado aparte, espera la señal acústica y baja la manilla suavemente."
+      },
+      "porta-interno": {
+        "title": "6. Salir y cerrar desde el interior",
+        "body": "Para salir del apartamento de ejemplo utiliza la manilla interior. Comprueba siempre que la puerta quede bien cerrada al entrar o salir."
+      }
+    }
+  },
+  "wifi": {
+    "networkLabel": "Nombre de la red (SSID)",
+    "passwordLabel": "Contraseña de ejemplo",
+    "copyButton": "Copiar contraseña",
+    "copiedButton": "Copiado",
+    "copiedAnnouncement": "Contraseña copiada al portapapeles.",
+    "copyError": "No se pudo copiar automáticamente. Selecciona y copia la contraseña manualmente.",
+    "modemWarningTitle": "No desconectar el módem ni la pasarela",
+    "modemWarningBody": "En este escenario de demostración el módem y la pasarela deben permanecer conectados porque mantienen operativa la cerradura electrónica. Evita desenchufar su toma dedicada."
+  },
+  "house": {
+    "sections": {
+      "climatizzatore": {
+        "title": "Aire acondicionado",
+        "body": "Texto de ejemplo: utiliza el mando dedicado para encender la unidad, regular la temperatura y apagarla al salir de la estancia.",
+        "note": "Nota breve de ejemplo: mantén las ventanas cerradas durante su uso para mayor confort."
+      },
+      "riscaldamento": {
+        "title": "Calefacción",
+        "body": "Texto de ejemplo: la temperatura se regula desde el termostato de pared de ejemplo. Evita cubrir los radiadores con tejidos o equipaje."
+      },
+      "lavatrice": {
+        "title": "Lavadora",
+        "body": "Texto de ejemplo: elige un programa corto o estándar en el selector frontal, añade una cantidad moderada de detergente e inicia el lavado. Deja la puerta entreabierta al terminar."
+      },
+      "forno": {
+        "title": "Horno",
+        "body": "Texto de ejemplo: selecciona el modo de cocción y la temperatura con los mandos frontales. Al terminar, vuelve a colocar siempre los selectores en cero."
+      },
+      "lavastoviglie": {
+        "title": "Lavavajillas",
+        "body": ""
+      },
+      "macchina-caffe": {
+        "title": "Cafetera",
+        "body": "Texto de ejemplo: comprueba que el depósito tenga agua limpia, enciende la máquina y espera a que el indicador deje de parpadear antes de preparar el café."
+      },
+      "tv-netflix": {
+        "title": "TV y Netflix",
+        "body": "Texto de ejemplo: enciende el televisor con el mando principal y elige la aplicación desde el menú inicial. Si inicias sesión con una cuenta personal, recuerda cerrarla antes de la salida."
+      },
+      "finestre-persiane": {
+        "title": "Ventanas y persianas",
+        "body": "Texto de ejemplo: acompaña las hojas con suavidad al abrirlas y asegura los topes de las persianas cuando haya viento."
+      },
+      "rifiuti": {
+        "title": "Residuos",
+        "body": "Texto de ejemplo: la cocina de demostración cuenta con cubos para separar orgánico, papel, envases y resto. No dejes bolsas en el rellano."
+      },
+      "regole-casa": {
+        "title": "Normas de la casa",
+        "body": "Texto de ejemplo: respeta la tranquilidad del edificio, no fumes en el interior y avisa a los anfitriones si surge algún inconveniente de ejemplo."
+      }
+    }
+  },
+  "nearby": {
+    "mapsAriaTemplate": "Abrir búsqueda genérica en Maps para {name}",
+    "categories": {
+      "dining": {
+        "title": "Dónde comer",
+        "places": {
+          "trattoria-demo-01": {
+            "name": "Trattoria Demo 01",
+            "description": "Local ficticio de ejemplo con cocina tradicional de estilo familiar."
+          },
+          "osteria-demo-02": {
+            "name": "Osteria Demo 02",
+            "description": "Restaurante de demostración pensado para cenas tranquilas de temporada."
+          },
+          "pizzeria-demo-03": {
+            "name": "Pizzeria Demo 03",
+            "description": "Pizzería de ejemplo con masas ligeras y propuestas clásicas."
+          },
+          "bistrot-demo-04": {
+            "name": "Bistrot Demo 04",
+            "description": "Local ficticio ideal para un almuerzo rápido o un plato único."
+          },
+          "taverna-demo-05": {
+            "name": "Taverna Demo 05",
+            "description": "Taberna de ejemplo con ambiente informal y platos de pasta."
+          },
+          "cucina-demo-06": {
+            "name": "Cucina Demo 06",
+            "description": "Restaurante de prueba con carta sencilla y opciones vegetarianas."
+          },
+          "forno-demo-07": {
+            "name": "Forno Demo 07",
+            "description": "Panadería ficticia con pizza al corte y focaccias para una pausa breve."
+          }
+        }
+      },
+      "sweetBreaks": {
+        "title": "Desayuno y pausas dulces",
+        "places": {
+          "pasticceria-demo-01": {
+            "name": "Pasticceria Demo 01",
+            "description": "Pastelería de ejemplo para desayunos con bollería y café."
+          },
+          "gelateria-demo-02": {
+            "name": "Gelateria Demo 02",
+            "description": "Heladería ficticia con sabores clásicos y sorbetes de fruta."
+          },
+          "caffetteria-demo-03": {
+            "name": "Caffetteria Demo 03",
+            "description": "Cafetería de demostración con mesas para una pausa sin prisas."
+          },
+          "cornetteria-demo-04": {
+            "name": "Cornetteria Demo 04",
+            "description": "Local de ejemplo dedicado a cruasanes y dulces horneados."
+          }
+        }
+      },
+      "drinks": {
+        "title": "Aperitivo y copas",
+        "places": {}
+      },
+      "groceries": {
+        "title": "Compra y alimentación",
+        "places": {
+          "bottega-demo-01": {
+            "name": "Bottega Demo 01",
+            "description": "Tienda de ejemplo para pan, fruta y productos básicos."
+          },
+          "mercato-demo-02": {
+            "name": "Supermercato Demo 02",
+            "description": "Supermercado de demostración para la compra diaria."
+          }
+        }
+      },
+      "usefulServices": {
+        "title": "Servicios útiles",
+        "places": {
+          "farmacia-demo": {
+            "name": "Farmacia Demo",
+            "description": "Farmacia de ejemplo para necesidades sanitarias básicas."
+          },
+          "lavanderia-demo": {
+            "name": "Lavanderia Demo",
+            "description": "Lavandería ficticia útil para lavados y secados rápidos."
+          }
+        }
+      }
+    }
+  },
+  "tips": {
+    "mapsAriaTemplate": "Abrir búsqueda en Maps para {name}",
+    "items": {}
+  },
+  "emergency": {
+    "scopeWarning": "Utiliza esta página únicamente ante una emergencia médica real, incendio o peligro inmediato.",
+    "numberLabel": "Número único europeo de emergencias",
+    "addressCardTitle": "Datos de ejemplo para comunicar",
+    "callButton": "Llamar al 112",
+    "noJsNotice": "Sin JavaScript, el número 112 sigue siendo legible arriba y puede marcarse manualmente desde el teléfono.",
+    "dialog": {
+      "title": "Confirmar llamada al 112",
+      "description": "Vas a simular una llamada al número de emergencias 112. En este entorno de demostración no se realizará ninguna llamada real.",
+      "realDescription": "Confirma solo si se trata de una emergencia real. Al continuar se abrirá el marcador del teléfono hacia el 112.",
+      "confirmButton": "Continuar con la llamada",
+      "demoConfirmedTitle": "Simulación completada",
+      "demoConfirmedBody": "Modo de demostración activo: no se ha iniciado ninguna llamada real al 112.",
+      "closeAfterDemo": "Cerrar aviso"
+    }
+  },
+  "contacts": {
+    "groupTitle": "Grupo de WhatsApp de la estancia (escenario de ejemplo)",
+    "groupBody": "En este escenario de demostración los huéspedes utilizan el grupo de WhatsApp creado para su reserva y gestionado por los dos anfitriones.",
+    "responseNote": "Los anfitriones responden tan pronto como les es posible durante el día; este canal de ejemplo no promete atención inmediata ni 24/7.",
+    "emergencyTitle": "¿Tienes una emergencia real?",
+    "emergencyBody": "Para emergencias médicas, seguridad o incendios, utiliza la página Emergencias.",
+    "emergencyAction": "Ir a Emergencias"
+  },
+  "review": {
+    "heading": "Cuenta tu experiencia",
+    "paragraph1": "Si esta estancia de ejemplo te resultó útil, una breve reseña en Google ayuda a otros viajeros a saber qué esperar con claridad.",
+    "paragraph2": "Si reservaste mediante una plataforma de alojamiento, también puedes compartir tu valoración allí con total libertad sobre lo positivo o lo mejorable.",
+    "demoButton": "Probar el botón de reseña",
+    "realButton": "Dejar una reseña",
+    "demoConfirmedTitle": "Simulación del botón de reseña",
+    "demoConfirmedBody": "Modo de demostración activo: no se ha abierto ningún enlace externo ni se ha enviado ninguna reseña.",
+    "feedbackTitle": "¿Tienes alguna sugerencia para los anfitriones?",
+    "feedbackBody": "Para consejos prácticos o comentarios puedes escribir directamente en el grupo de WhatsApp de tu estancia."
+  }
+}
